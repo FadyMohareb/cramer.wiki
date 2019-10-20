@@ -56,7 +56,7 @@ function has been described in the [Tracks](#tracks) section. You can
 either activate all the Ensembl tracks at once or select individual
 tracks to be displayed.
 
-![](media/image012.png)
+![](https://github.com/FadyMohareb/genoverse/raw/master/Wiki/Images/image012.png)
 
 *Fig. 6 Form for new visualization instance on Genoverse*
 
@@ -132,7 +132,7 @@ on a chromosome, e.g. PLAC1 on chromosome X, by first selecting the
 correct chromosome from the drop down menu and then clicking on the
 “Search” button and typing “PLAC1” in the name field</span> (**Fig. 8**).
 
-![](media/image016.png)
+![](https://github.com/FadyMohareb/genoverse/raw/master/Wiki/Images/image016.png)
 
 *Fig. 8 Genoverse 2.0 gene search form.*
 
@@ -147,7 +147,7 @@ window will appear with additional information (**Fig. 9**). If you
 click on the gene name on the pop-up window, you will be redirected to
 the Ensembl webpage for this gene, which will open in a new tab.
 
-![](media/image017.png)
+![](https://github.com/FadyMohareb/genoverse/raw/master/Wiki/Images/image017.png)
 
 *Fig. 9 Genoverse gene search result for PLAC1*
 
