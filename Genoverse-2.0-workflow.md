@@ -18,7 +18,7 @@ implement, and a selection of the tracks to visualize; that will be
 displayed in the browser. The genome data could be obtained from a local
 file or through Ensembl database.
 
-![C:\\Users\\Sergio\\Desktop\\forsergio.png](media/image001.png)
+![Workflow](Images/image001.png)
 
 *Fig.1. Diagram of the relation between the multiple webpages that form*
 *Genoverse 2.0.*
