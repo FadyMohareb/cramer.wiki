@@ -1,6 +1,6 @@
 ## Tracks
 
-Currently, Genoverse 2.0 has sixteen different tracks available that can
+Currently, Cramer has sixteen different tracks available that can
 be divided into three groups: **Standard** tracks, **Ensembl** tracks,
 and **File** tracks.
 
@@ -73,9 +73,9 @@ no limit to the number of **Custom** tracks a user can create.
 ## Plugins
 
 Table 1. provides a summary and short description of the plugins
-available in Genoverse 2.
+available in Cramer.
 
-**Table 1. Plugins included in Genoverse 2.**
+**Table 1. Plugins included in Cramer.**
 
 <table>
 <thead>
@@ -131,7 +131,7 @@ available in Genoverse 2.
 <tr class="even">
 <td>File Drop</td>
 <td><ul>
-<li><p>Allows users to drag and drop a file -in a format supported by Genoverse 2- directly into the browser and display it.</p></li>
+<li><p>Allows users to drag and drop a file -in a format supported by Cramer directly into the browser and display it.</p></li>
 </ul></td>
 </tr>
 </tbody>
