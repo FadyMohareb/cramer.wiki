@@ -1,6 +1,6 @@
-## Genoverse 2.0 workflow
+## Cramer workflow
 
-Genoverse 2.0 consists of multiple web pages backed by a node server, and
+Cramer consists of multiple web pages backed by a node server, and
 a mongo database. It provides a number of web pages to assist with
 setting up and visualising genomic tracks (**Fig. 1**), with the actual
 genome browser page as the main gateway for the program. It is made up
@@ -10,7 +10,7 @@ end position. These features can either be fetched from Ensembl or
 extracted from a local or FTP file. Currently, the browser
 supports the following types of data files: FASTA, BED, BIGBED, BAM,
 WIG, BIGWIG, GFF, GFF3, GTF, VCF and RSEM genes.results. In addition,
-Genoverse has a series of plugins which add extra functionalities.
+Cramer has a series of plugins which add extra functionalities.
 
 The plugins and tracks can be configured on the instance webpage. An
 instance is a combination of a chosen genome, a choice of the plugins to
@@ -18,10 +18,10 @@ implement, and a selection of the tracks to visualize; that will be
 displayed in the browser. The genome data could be obtained from a local
 file or through Ensembl database.
 
-![Workflow](https://github.com/FadyMohareb/genoverse/blob/master/Wiki/Images/image001.png)
+![Workflow](https://github.com/FadyMohareb/cramer/blob/master/Wiki/Images/image001.png)
 
 *Fig.1. Diagram of the relation between the multiple webpages that form*
-*Genoverse 2.0.*
+*Cramer*
 
 
 
@@ -71,7 +71,7 @@ for compatibility for each file type are the following:
     using the "processingBAM.sh" script.
 
   - **read coverage BIGWIG:** These files can be made compatible with
-    Genoverse 2 by using the "processingBAM.sh" script that is included
+    Cramer by using the "processingBAM.sh" script that is included
     with the program. This script automates the steps to configure the
     BAM file and generate a BIGWIG file for FTP loading, which can be
     loaded into the program.
