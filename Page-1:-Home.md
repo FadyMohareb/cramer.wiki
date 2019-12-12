@@ -1,4 +1,4 @@
-Welcome to the genoverse wiki!
-Genoverse 2.0 is a customisable, back-end independent JavaScript and Jade based genome browser for interactive exploration of genomic data. Data is visualized in the browser, meaning Genoverse 2.0 can be installed on any website and show data from a wide range of online, ftp links or local sources. Genoverse 2.0 works with a variety of formats, such as XML, JSON, BED, VCF, GFF, GFF3, BAM or delimited text files, and can be customised to parse and display any data source as required.
+Welcome to the Cramer wiki!
+The Cranfield Genome Browser (Cramer) is a customisable, back-end independent JavaScript and Jade based genome browser for interactive exploration of genomic data. Data is visualized in the browser, meaning Cramer can be installed on any website and show data from a wide range of online, ftp links or local sources. Cramer works with a variety of formats, such as XML, JSON, BED, VCF, GFF, GFF3, BAM or delimited text files, and can be customised to parse and display any data source as required.
 
-The application and source code is freely available to download from the Genoverse Github repository: https://github.com/FadyMohareb/genoverse.
+The application and source code is freely available to download from the Cramer Github repository: https://github.com/FadyMohareb/cramer.
