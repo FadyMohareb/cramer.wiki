@@ -1,8 +1,8 @@
-# How to navigate Genoverse 2.0
+# How to navigate Cramer
 
 ## Welcome page
 
-![](https://github.com/FadyMohareb/genoverse/blob/master/Wiki/Images/image005.png)
+![](https://github.com/FadyMohareb/cramer/blob/master/Wiki/Images/image005.png)
 
 *Fig.3. Welcome page of the program for a logged-in user.*
 
@@ -42,7 +42,7 @@ logged-in there will be two additional buttons:
   - 
 **Instance page**
 
-![](https://github.com/FadyMohareb/genoverse/blob/master/Wiki/Images/image007.png)
+![](https://github.com/FadyMohareb/cramer/blob/master/Wiki/Images/image007.png)
 
 *Fig.4. (A) Instance page with examples of how to fill each field. (B)*
 *Pop-up window to create a new sub-track in the GFF Gene parent track*.
@@ -101,7 +101,7 @@ filled, a red alert will inform the user about the cause of the error.
 
 ## Genome browser page
 
-![](https://github.com/FadyMohareb/genoverse/blob/master/Wiki/Images/image010.png)
+![](https://github.com/FadyMohareb/cramer/blob/master/Wiki/Images/image010.png)
 
 *Fig.5. Genome browser page. In the browse is displayed the karyotype*
 *of the chromosome 5 of Mus musculus and the genes found in Ensembl for*
